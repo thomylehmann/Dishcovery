@@ -1,0 +1,7 @@
+{
+  "name": "DishcoveryApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
