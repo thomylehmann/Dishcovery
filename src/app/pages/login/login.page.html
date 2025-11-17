@@ -1,0 +1,34 @@
+<ion-content class="login-container">
+  <div class="form-wrapper">
+    <div class="logo">
+      <img src="assets/images/logotipo.png" alt="Logo" />
+    </div>
+    <form>
+      <div class="custom-input">
+        <ion-label class="input-label">Correo Electrónico</ion-label>
+        <ion-input [(ngModel)]="email" name="email" class="input-field" type="email" required></ion-input>
+      </div>
+      <div class="custom-input">
+        <ion-label class="input-label">Contraseña</ion-label>
+        <ion-input [(ngModel)]="password" name="password" class="input-field" type="password" required></ion-input>
+      </div>
+      <div class="button-wrapper">
+        <ion-button expand="block" class="login-btn" (click)="login()">
+          Iniciar Sesión
+        </ion-button>
+      </div>
+    </form>
+    <div class="links">
+      <p>¿No tienes cuenta? <a href="#">Regístrate</a></p>
+      <a href="#">¿Olvidaste tu contraseña?</a>
+    </div>
+  </div>
+</ion-content>
+
+
+
+
+
+
+
+

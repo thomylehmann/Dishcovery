@@ -1,0 +1,65 @@
+<ion-header>
+  <ion-toolbar class="header-toolbar">
+    <div class="logo-container">
+      <img src="assets/images/logotipo.png" alt="Logo" class="header-logo" />
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="explorar-container">
+  
+  <ion-searchbar placeholder="¿Qué querés comer hoy?" (ionInput)="searchRestaurants($event)"></ion-searchbar>
+
+  
+  <ion-card class="ad-card">
+    <ion-img src="assets/images/pautado.png" alt="Publicidad"></ion-img>
+    <ion-card-header>
+      <small class="sponsored-text">Sponsored</small>
+    </ion-card-header>
+  </ion-card>
+  
+  
+  <ion-grid>
+    <ion-row>
+      <ion-col size="6" *ngFor="let restaurant of filteredRestaurants">
+        
+        <ion-card class="restaurant-card" (click)="goToDetails(restaurant.id)">
+          <ion-img [src]="restaurant.image" alt="{{ restaurant.name }}"></ion-img>
+          <ion-card-header>
+            <ion-card-title>{{ restaurant.name }}</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar class="footer-toolbar">
+    <ion-buttons slot="start">
+      <ion-button>
+        <ion-icon name="star-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
+    <ion-buttons slot="center">
+      <ion-button>
+        <ion-icon name="home-outline" class="home-icon"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon name="person-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>
+
+
+
+
+
+
+
+
